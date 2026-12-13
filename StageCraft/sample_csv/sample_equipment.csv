@@ -1,0 +1,6 @@
+equipmentId,name,category,dailyRate,condition
+EQ-06,Sony VENICE 2 8K Camera,Camera,85000,OPERATIONAL
+EQ-07,Aputure Electro Storm XT26 LED,Lighting,32000,OPERATIONAL
+EQ-08,DJI Ronin 4D Gimbal Rig,Grip,28000,UNDER_MAINTENANCE
+EQ-09,Negative Rate Gear,Audio,-1500,OPERATIONAL
+EQ-10,Invalid Condition Gear,Camera,50000,BROKEN_BAD_ENUM

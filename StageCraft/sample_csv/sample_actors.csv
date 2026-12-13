@@ -1,0 +1,6 @@
+memberId,name,contactInfo,baseCompensation,characterName,assignedProductionId
+ACT-05,Priyamani,priyamani@cinema.in,45000000,Lakshmi,PRD-101
+ACT-06,Sunil Grover,sunil@studio.in,30000000,Irani,PRD-101
+ACT-07,Invalid Negative Pay,bad@test.in,-5000,Test Role,PRD-101
+ACT-08,Bad Number Row,bad2@test.in,not_a_number,Test Role 2,PRD-101
+ACT-09,Missing Columns Row,only_three_cols
